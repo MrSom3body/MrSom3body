@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Karun Sandhu&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 140, Total Commits  : 4256, Total PRs: 331, Total Issues: 45, Contributed to (last year): 16</desc>
+        <desc id="descId">Total Stars Earned: 140, Total Commits  : 4260, Total PRs: 331, Total Issues: 45, Contributed to (last year): 16</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 35.878609621036;
+        stroke-dashoffset: 35.872539591678844;
       }
     }
   
